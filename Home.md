@@ -1,8 +1,3 @@
-### Csapattagok:
-Nagy Bence Damján
-
-Németh Gábor
-
 # SWARM Simulator - Szoftverarchitektúrák Házi Feladat Követelményspecifikáció
 ## Követelmények:
 
@@ -13,4 +8,9 @@ A programot a jelenleg legmodernebb C++ szabvány, a C++20 szerint készítjük 
 A program Use-Case diagramja:
 
 ![](https://github.com/Gabendi/szoftverarch/blob/main/docs/diagrams/SWARM_USE_CASE.svg)
+
+### Csapattagok:
+Nagy Bence Damján
+
+Németh Gábor
 
